@@ -8,6 +8,9 @@ been made still needs to be figured out.
 
 
 //Todo: Need to build the counter to keep track of active positions in each contract.
+
 //Todo: Need to build the block to disable the input of orders.
+
 //Todo: Need to build a configuration for time frames.
+
 //Todo: Failsafe emergency flatten. -- This will exist in the event of an unforeseen bug like being locked out of making an action but still holding an active position, I don't want you to lose money because of this. That would defeat the purpose.
